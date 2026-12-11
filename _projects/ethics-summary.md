@@ -1,9 +1,9 @@
 ---
 layout: project
-title: Engineers and Society Summary
-description: Summary of Learnings from Engineers and Society
+title: 737 Max Learnings - Engineers and Society Summary
+description: Summary of Learnings from Engineers and Society about the Boeing 737 Max Case
 technologies: [Ethical Reasoning]
-image: /assets/images/737max.png
+image: /assets/images/737max.jpg
 ---
 
 I think that the two Boeing 737 MAX crashes did not come from one bad sensor or one bad engineer. They instead came from a chain of decisions, and at several points someone knew something was wrong and chose not to say anything or fix it. In this essay I use the Luegenbiehl framework to pinpoint those moments, look at why engineers didn't act, and work out what would have prevented them. The references in this essay are from the readings we looked at in class with the addition of a DOJ press release about the acquittal of Mark Forkner. 
