@@ -16,14 +16,14 @@ Our team designed a three-bladed wind turbine rotor to maximize shaft power at 7
  
 We chose the NACA 6412 airfoil for its high predicted lift-to-drag ratio at Re ≈ 50,000, and twisted the blade across 20 radial stations to hold a 3.75° angle of attack along the span. We used the full 6 in span with a constant 2 in chord to maximize the swept area. Before printing, we checked bending stress (about 0.06 MPa, far below the material's strength), brake torque capacity, and ANSYS natural frequencies.
  
-![XFOIL lift-to-drag ratio vs. angle of attack for the NACA 6412]({{ "/assets/images/xfoil-clcd.jpg" | relative_url }}){: width="55%" style="display:block; margin:0 auto;"}
+![XFOIL lift-to-drag ratio vs. angle of attack for the NACA 6412]({{ "/assets/images/xfoil-clcd.jpg" | relative_url }}){: width="70%" style="display:block; margin:0 auto;"}
 *XFOIL-predicted C<sub>L</sub>/C<sub>D</sub> for the NACA 6412 at Re = 50,000. The peak set the 3.75° design angle.*
  
 ## Testing and results
  
 We tested eight wind speeds from 3.8 to 9.0 m/s, stepping up a torque brake at each speed to sweep rotor speed while logging power. The best recorded point was **2.962 W at 7.39 m/s and 1,747 RPM**: close to the design wind speed, but well above the design RPM. The brake ran out of capacity before the rotor stalled, so the true peak wasn't captured. Next steps are a stronger brake and repeated sweeps.
  
-![Measured shaft power vs. rotor speed for eight wind speeds]({{ "/assets/images/power-vs-rpm.jpg" | relative_url }}){: width="55%" style="display:block; margin:0 auto;"}
+![Measured shaft power vs. rotor speed for eight wind speeds]({{ "/assets/images/power-vs-rpm.jpg" | relative_url }}){: width="90%" style="display:block; margin:0 auto;"}
 *Shaft power vs. rotor speed for all eight wind speeds. The star marks the 2.962 W peak; the dashed line marks 1,000 RPM.*
  
 ## My contribution
